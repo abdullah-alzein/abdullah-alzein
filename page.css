@@ -1,0 +1,166 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #2b2b45);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container */
+.d1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.d2 {
+    width: 100%;
+    max-width: 600px;
+}
+
+.d3 {
+    background: #2f2f4a;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* Header */
+.d4 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.h1 {
+    font-size: 28px;
+}
+
+/* Add button */
+.button1 {
+    background: #4caf50;
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+.button1:hover {
+    background: #45a049;
+    transform: scale(1.1);
+}
+
+/* Tasks container */
+.tasks {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Task card */
+.task {
+    background: #3a3a5a;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.task:hover {
+    transform: scale(1.02);
+}
+
+/* Completed task */
+.task.done {
+    opacity: 0.6;
+    text-decoration: line-through;
+}
+
+/* Info */
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.h2 {
+    font-size: 18px;
+}
+
+.History {
+    font-size: 12px;
+    opacity: 0.8;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* Buttons */
+.actions button {
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Delete */
+.button2 {
+    background: #e53935;
+    color: white;
+}
+
+.button2:hover {
+    background: #c62828;
+}
+
+/* Done */
+.button3 {
+    background: #4caf50;
+    color: white;
+}
+
+.button3:hover {
+    background: #388e3c;
+}
+
+/* Undo */
+.button3No {
+    background: #ff9800;
+    color: white;
+}
+
+.button3No:hover {
+    background: #ef6c00;
+}
+
+/* Edit */
+.button4 {
+    background: #2196f3;
+    color: white;
+}
+
+.button4:hover {
+    background: #1976d2;
+}
